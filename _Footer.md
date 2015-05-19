@@ -1,3 +1,3 @@
-[Home](Home)
-[Functions](Functions)
+[Home](Home)|
+[Functions](Functions)|
 [Config Files](Config)
