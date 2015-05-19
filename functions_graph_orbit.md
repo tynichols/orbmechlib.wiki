@@ -1,0 +1,2 @@
+# graph_orbit()
+graph_orbit() is the function which takes all the necessary orbital elements and graphs them with pyplot and matplotlib. It graphs the ellipse with a matplotlib.patches Ellipse object, and also adds a circle for the planetary body. 
